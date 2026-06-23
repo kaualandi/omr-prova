@@ -1,0 +1,7 @@
+node_modules/
+debug/
+*.log
+.DS_Store
+
+# PDFs de cartões contêm dados de alunos — não versionar
+*.pdf
